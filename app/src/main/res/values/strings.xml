@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Kairos</string>
+    <string name="share_label">Send to Kairos</string>
+    <string name="tile_ask">Ask Kairos</string>
+    <string name="tile_pause">Pause Kairos</string>
+    <string name="w_now">Kairos · Now</string>
+    <string name="w_battery">Kairos · Battery</string>
+    <string name="w_weather">Kairos · Weather</string>
+    <string name="w_next">Kairos · Next up</string>
+    <string name="w_clock">Kairos · Clock</string>
+    <string name="w_quick">Kairos · Quick actions</string>
+    <string name="w_now_d">The one thing that matters right now</string>
+</resources>

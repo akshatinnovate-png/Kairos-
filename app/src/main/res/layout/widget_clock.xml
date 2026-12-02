@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/widget_bg_light" android:padding="8dp">
+    <AnalogClock android:id="@+id/clock" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:layout_gravity="center"
+        android:dial="@drawable/clock_dial" android:hand_hour="@drawable/clock_hour"
+        android:hand_minute="@drawable/clock_minute" android:hand_second="@drawable/clock_second" />
+    <TextClock android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal|bottom" android:layout_marginBottom="26dp"
+        android:format12Hour="EEE d" android:format24Hour="EEE d"
+        android:textColor="#FFFF7A1A" android:textSize="11sp" android:textStyle="bold" />
+</FrameLayout>
